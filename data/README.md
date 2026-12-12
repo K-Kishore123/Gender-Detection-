@@ -1,0 +1,1 @@
+Expected CSV schema: `name,label`. Use a documented, appropriately licensed aggregate dataset. Do not add private personal data. Keep the actual dataset out of version control.
